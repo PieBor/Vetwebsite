@@ -1,0 +1,11 @@
+﻿@model VetWebsite.Models.AdminDashboardViewModel
+
+<h2>Admin Dashboard</h2>
+
+<div class="dashboard">
+    <div><strong>Owners:</strong> @Model.OwnerCount</div>
+    <div><strong>Pets:</strong> @Model.PetCount</div>
+    <div><strong>Total Income:</strong> $@Model.TotalIncome</div>
+    <div><strong>Total Expenses:</strong> $@Model.TotalExpense</div>
+    <div><strong>Profit:</strong> $@Model.Profit</div>
+</div>

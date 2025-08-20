@@ -1,0 +1,80 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<link rel="stylesheet" href="~/css/vet-homepage.css" />
+
+<div class="container py-5 vet-homepage">
+
+    <div class="hero text-start mb-5 d-flex flex-column align-items-center">
+        <h1 class="display-4 fw-bold">
+            Expert Veterinary Care<br />
+            Your Pet's Health Matters
+        </h1>
+        <p class="lead">
+            Compassionate, professional care for your beloved pets. Trust us to keep them happy and healthy.
+        </p>
+        <img src="~/images/vet-owl.jpg"
+             class="rounded-4 w-75 align-center"
+             alt="Vet holding an owl" />
+        <a href="/Appointments/Create" class="btn btn-primary btn-lg mt-3">Book an Appointment</a>
+    </div>
+
+    <section class="services">
+        <h2 class="mb-4 text-center">Our Services</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card shadow-sm h-100 service-card">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Wellness Exams</h5>
+                        <img src="~/images/vet-hedgehog.jpg" class="rounded-4 w-75 m-3" alt="Vet holding a hedgehog" />
+                        <p class="card-text">Routine checkups to keep your pet healthy all year round.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card shadow-sm h-100 service-card align-content-center">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Vaccinations</h5>
+                        <img src="~/images/vet-dog.jpg" class="rounded-4 w-75 m-3" alt="Vet holding a dog" />
+                        <p class="card-text">Protect your pets from infectious diseases with timely vaccines.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card shadow-sm h-100 service-card">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Dental Care</h5>
+                        <img src="~/images/pomeranian.jpg" class="rounded-4 w-75 m-3" alt="Pomeranian dog" />
+                        <p class="card-text">Keep your pet’s smile bright with professional dental cleaning and care.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials mt-5 bg-light p-4 rounded">
+        <h2 class="mb-4">What Our Clients Say</h2>
+        <div class="row g-4">
+            <div class="col-md-6">
+                <blockquote class="blockquote">
+                    <p>"The staff took excellent care of my dog. Friendly, knowledgeable, and caring!"</p>
+                    <footer class="blockquote-footer">Jessica M.</footer>
+                </blockquote>
+            </div>
+            <div class="col-md-6">
+                <blockquote class="blockquote">
+                    <p>"Great service and easy appointment scheduling. Highly recommend Happy Paws Clinic."</p>
+                    <footer class="blockquote-footer">Mark D.</footer>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-info mt-5 text-center">
+        <h2>Contact Us</h2>
+        <p>123 Pet Street, Animal Town, AT 45678</p>
+        <p>Email: contact@happypaws.com | Phone: (123) 456-7890</p>
+    </section>
+
+</div>
